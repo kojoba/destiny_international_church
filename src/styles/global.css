@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+:root {
+  --primary-color: #1b365d;
+  --secondary-color: #c89b3c;
+  --accent-color: #f2e6c9;
+  --dark-color: #101828;
+  --text-color: #475467;
+  --light-text: #667085;
+  --white: #ffffff;
+  --background-color: #f8f9fb;
+  --border-color: #e4e7ec;
+
+  --heading-font: "Playfair Display", serif;
+  --body-font: "DM Sans", sans-serif;
+
+  --container-width: 1180px;
+  --section-spacing: 90px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--body-font);
+  background: var(--white);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+main {
+  min-height: 70vh;
+}
+
+.container {
+  width: min(90%, var(--container-width));
+  margin-inline: auto;
+}
+
+.section {
+  padding: var(--section-spacing) 0;
+}
+
+.section-light {
+  background: var(--background-color);
+}
+
+.section-title {
+  font-family: var(--heading-font);
+  color: var(--dark-color);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.section-description {
+  max-width: 650px;
+  color: var(--light-text);
+  font-size: 1.05rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--secondary-color);
+  color: var(--dark-color);
+}
+
+.btn-primary:hover {
+  background: #ddb257;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border-color: var(--white);
+  color: var(--white);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--primary-color);
+}
+
+.page-placeholder {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.page-placeholder h1 {
+  font-family: var(--heading-font);
+  font-size: 3rem;
+  color: var(--primary-color);
+}
